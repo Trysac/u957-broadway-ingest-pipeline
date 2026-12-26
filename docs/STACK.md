@@ -14,7 +14,7 @@
 | Semgrep CE + OSV-Scanner | The factory's own rules (generic engine: Semgrep CE does not parse Elixir); OSV advisories over `mix.lock`. |
 | mix hex.audit + mix_audit | Retired Hex releases and the Elixir security advisories for every locked package. |
 | gitleaks | Secret scanning locally and in CI. |
-| GitHub Actions + Dependabot | Thin CI wrapper over the local gates; weekly dependency updates. |
+| GitHub Actions | Thin CI wrapper over the local gates. |
 
 ## Discarded
 
